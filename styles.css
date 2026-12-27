@@ -790,19 +790,19 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   body.home .hero-card {
     position: relative;
     flex: 0 0 58.7svh;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: minmax(0, 1fr);
-    column-gap: 6vw;
-    padding: 2.75svh 1.1vw 2.75svh 3.9vw;
+    grid-template-columns: calc(24 * min(2.22vw, 3.13svh)) auto;
+    grid-template-rows: minmax(0, 1fr) auto auto minmax(0, 1fr);
+    justify-content: center;
+    column-gap: 3vw;
+    padding: 2.75svh 2vw;
     container-type: normal;
   }
 
   body.home .hero-copy {
-    grid-area: 1 / 1;
-    align-self: center;
+    grid-area: 2 / 1;
     justify-content: center;
     gap: 2svh;
-    padding-bottom: 2svh;
+    padding-bottom: 0;
   }
 
   body.home .hero-copy h2 {
@@ -810,7 +810,8 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 
   body.home .hero-copy p {
-    max-width: 26em;
+    max-width: 24em;
+    text-wrap: balance;
     margin-inline: auto;
     font-size: min(2.22vw, 3.13svh);
     line-height: 1.35;
@@ -830,10 +831,10 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 
   body.home .hero-visual {
-    grid-area: 1 / 2;
+    grid-area: 1 / 2 / -1 / 3;
     min-height: 0;
   }
-
+   
   body.home .hero-art {
     width: auto;
     max-width: 38vw;
