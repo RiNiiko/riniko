@@ -8,56 +8,35 @@
 
     <title>RiNiko Portfolio</title>
 
-    <!-- Social sharing -->
     <meta property="og:site_name" content="RiNiko Portfolio" />
     <meta property="og:title" content="RiNiko Portfolio" />
     <meta property="og:type" content="website" />
     <meta property="og:description" content="This is my portfolio" />
-    <!-- After deploying, replace the relative image path below with your full https:// URL. -->
     <meta property="og:image" content="assets/images/card.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="800" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?display=swap&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700"
       rel="stylesheet"
     />
-
-    <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css" />
-
-    <!-- Scripts -->
     <script src="js/main.js" defer></script>
 
-    <!-- Keep the page usable if JavaScript is disabled. -->
     <noscript>
       <style>
-        body {
-          overflow: auto !important;
-        }
-
-        body::after {
-          display: none !important;
-        }
-
-        .site-main > .inner,
-        .site-main {
-          opacity: 1 !important;
-          transform: none !important;
-          transition: none !important;
-          filter: none !important;
-        }
+        body.is-loading { overflow: auto; }
+        body.is-loading::after { display: none; }
+        body.is-loading .site { opacity: 1; }
       </style>
     </noscript>
   </head>
 
   <body class="is-loading">
-    <!-- Icon sprite -->
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true" focusable="false">
       <symbol id="icon-home" viewBox="0 0 40 40">
         <path d="M2.4,16.9s.2.2.5.2h2.2s0,0,.1-.1l14.5-8.8c.2-.1.4-.1.6,0l14.5,8.8s0,0,.1.1h2.1c.3,0,.5-.2.5-.2.5-.5.5-1.5,0-2,0,0-2.4-1.5-5.4-3.3v-5.6c0-.5-.4-1-1-1h-2.7c-.5,0-1,.4-1,1v2.8c-3.1-1.9-6-3.7-7.2-4.4-.3-.2-.6-.2-.9,0C16.8,6,2.4,14.9,2.4,14.9c-.5.5-.5,1.5,0,2.1ZM5.5,18.1s0,0,0,0v15.2c0,1,.5,1.5,1.5,1.5h9.3v-9.9c0-.5.4-1,1-1h5.6c.5,0,1,.4,1,1v9.9h9.3c1,0,1.5-.5,1.5-1.5v-15.2c-.1,0-14.5-8.7-14.5-8.7,0,0-14.4,8.7-14.5,8.7Z" />
@@ -90,427 +69,212 @@
       </symbol>
     </svg>
 
-    <div class="site-wrapper">
-      <div class="site-main" role="main">
-        <div class="inner">
-          <!-- ================================================================
-               Homepage
-               ================================================================ -->
-          <section id="homepage-section" aria-labelledby="text03">
-            <ul id="buttons01" class="buttons-component instance-1" aria-label="Portfolio sections">
-              <li>
-                <a href="#homepage" class="n01" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-home"></use></svg>
-                  <span class="label">Homepage</span>
-                </a>
-              </li>
-              <li>
-                <a href="#gamedesign" class="n02" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg>
-                  <span class="label">Game Design</span>
-                </a>
-              </li>
-              <li>
-                <a href="#video" class="n03" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
-                  <span class="label">Video Editing</span>
-                </a>
-              </li>
-              <li>
-                <a href="#design" class="n04" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-art"></use></svg>
-                  <span class="label">Design</span>
-                </a>
-              </li>
-            </ul>
+    <div class="site">
+      <nav class="nav" aria-label="Portfolio sections">
+        <a href="#homepage"><svg aria-hidden="true"><use href="#icon-home" /></svg>Homepage</a>
+        <a href="#gamedesign"><svg aria-hidden="true"><use href="#icon-gamepad" /></svg>Game Design</a>
+        <a href="#video"><svg aria-hidden="true"><use href="#icon-play" /></svg>Video Editing</a>
+        <a href="#design"><svg aria-hidden="true"><use href="#icon-art" /></svg>Design</a>
+      </nav>
 
-            <h1 id="text03" class="text-component instance-3 style-6">RiNiko Portfolio</h1>
-
-            <div id="container04" class="container-component instance-4 style-2 columns full screen">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text04" class="text-component instance-4 style-3">RiNiko</h2>
-                    <p id="text06" class="text-component instance-6 style-4">
-                      A college student who wants to be a game designer but is trying to pursue a degree in design. I
-                      enjoy video editing. I also play games so yeah I'm a gamer :3
-                    </p>
-                    <ul id="icons03" class="icons-component instance-3 style-2" aria-label="Social links">
-                      <li>
-                        <a class="n01" href="https://www.instagram.com/riniiko/" role="button" aria-label="Instagram">
-                          <svg aria-hidden="true" focusable="false"><use href="#icon-instagram"></use></svg>
-                          <span class="label">Instagram</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a class="n02" href="https://xhslink.com/m/2fk5k97CFRy" role="button" aria-label="Xiaohongshu">
-                          <svg aria-hidden="true" focusable="false"><use href="#icon-xiaohongshu"></use></svg>
-                          <span class="label">Xiaohongshu</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a class="n03" href="https://risa-akiyama.itch.io/" role="button" aria-label="Itch.io">
-                          <svg aria-hidden="true" focusable="false"><use href="#icon-itch"></use></svg>
-                          <span class="label">Itch.io</span>
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <div id="image02" class="image-component instance-2 style-1" data-position="center">
-                      <span class="frame">
-                        <img
-                          src="assets/images/image02.png"
-                          alt="Drawing of a pink-haired character with oversized sparkling eyes and a pink top"
-                        />
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+      <main>
+        <section id="homepage-section" class="page hero" aria-labelledby="home-title">
+          <h1 id="home-title">RiNiko Portfolio</h1>
+          <div class="hero-card">
+            <div class="hero-copy">
+              <h2>RiNiko</h2>
+              <p>
+                A college student who wants to be a game designer but is trying to pursue a degree in design. I
+                enjoy video editing. I also play games so yeah I'm a gamer :3
+              </p>
+              <ul class="socials" aria-label="Social links">
+                <li>
+                  <a href="https://www.instagram.com/riniiko/" aria-label="Instagram">
+                    <svg aria-hidden="true"><use href="#icon-instagram" /></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://xhslink.com/m/2fk5k97CFRy" aria-label="Xiaohongshu">
+                    <svg aria-hidden="true"><use href="#icon-xiaohongshu" /></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://risa-akiyama.itch.io/" aria-label="Itch.io">
+                    <svg aria-hidden="true"><use href="#icon-itch" /></svg>
+                  </a>
+                </li>
+              </ul>
             </div>
-          </section>
-
-          <!-- ================================================================
-               Game Design
-               ================================================================ -->
-          <section id="gamedesign-section" aria-labelledby="text09">
-            <ul id="buttons02" class="buttons-component instance-2" aria-label="Portfolio sections">
-              <li>
-                <a href="#homepage" class="n01" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-home"></use></svg>
-                  <span class="label">Homepage</span>
-                </a>
-              </li>
-              <li>
-                <a href="#gamedesign" class="n02" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg>
-                  <span class="label">Game Design</span>
-                </a>
-              </li>
-              <li>
-                <a href="#video" class="n03" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
-                  <span class="label">Video Editing</span>
-                </a>
-              </li>
-              <li>
-                <a href="#design" class="n04" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-art"></use></svg>
-                  <span class="label">Design</span>
-                </a>
-              </li>
-            </ul>
-
-            <h1 id="text09" class="text-component instance-9 style-6">Game Design</h1>
-
-            <div id="container03" class="container-component instance-3 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text05" class="text-component instance-5 style-1">
-                      I Was Bored So I Joined the Hero from Another World's Party
-                    </h2>
-                    <p id="text11" class="text-component instance-11 style-2">
-                      Isekai inspired visual novel. It's voice acted (and not very well, to be honest my friends are NOT
-                      voice actors except Kris because he's the G.O.A.T) and there are some bugs, SO PLEASE DONT JUDGE
-                      THAT MUCH THANKS
-                    </p>
-                  </div>
-
-                  <div>
-                    <div id="image04" class="image-component instance-4 style-1" data-position="center">
-                      <a
-                        href="https://risa-akiyama.itch.io/i-was-bored-so-i-joined-the-hero-from-another-worlds-party"
-                        class="frame"
-                      >
-                        <img
-                          src="assets/images/image04.jpg"
-                          alt="Key art for I Was Bored So I Joined the Hero from Another World's Party, showing a horned character seated on a throne"
-                        />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div class="hero-visual">
+              <img
+                class="hero-art"
+                src="assets/images/image02.png"
+                alt="Drawing of a pink-haired character with oversized sparkling eyes and a pink top"
+              />
             </div>
+          </div>
+        </section>
 
-            <div id="container09" class="container-component instance-9 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="0,1" data-reorder-breakpoint="medium">
-                  <div>
-                    <div id="image07" class="image-component instance-7 style-1" data-position="center">
-                      <a href="https://mega.nz/folder/8QsFASRZ#zh_RR-oCscsU_sFqlQ-AOA" class="frame">
-                        <img
-                          src="assets/images/image07.jpg"
-                          alt="Illustration of a tree-stump creature and a blonde, cat-eared girl holding hands"
-                        />
-                      </a>
-                    </div>
-                  </div>
+        <section id="gamedesign-section" class="page" aria-labelledby="gamedesign-title">
+          <h1 id="gamedesign-title">Game Design</h1>
 
-                  <div>
-                    <h2 id="text22" class="text-component instance-22 style-5">Can You Find Bibble?</h2>
-                    <p id="text23" class="text-component instance-23 style-7">
-                      Oh no! I lost Bibble. Please find him for me! What's Bibble? He's my best friend, obviously... oh,
-                      you mean what IS he? That.. I have no idea.
-                    </p>
-                  </div>
-                </div>
-              </div>
+          <article class="row flip" style="--h: #d40000; --p: #000">
+            <div>
+              <h2>I Was Bored So I Joined the Hero from Another World's Party</h2>
+              <p>
+                Isekai inspired visual novel. It's voice acted (and not very well, to be honest my friends are NOT
+                voice actors except Kris because he's the G.O.A.T) and there are some bugs, SO PLEASE DONT JUDGE THAT
+                MUCH THANKS
+              </p>
             </div>
+            <a
+              class="frame"
+              href="https://risa-akiyama.itch.io/i-was-bored-so-i-joined-the-hero-from-another-worlds-party"
+            >
+              <img
+                src="assets/images/image04.jpg"
+                alt="Key art for I Was Bored So I Joined the Hero from Another World's Party, showing a horned character seated on a throne"
+              />
+            </a>
+          </article>
 
-            <div id="container05" class="container-component instance-5 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text07" class="text-component instance-7 style-8">The Fine Place</h2>
-                    <p id="text15" class="text-component instance-15 style-9">
-                      This is a VR Experience based off the TV show The Good Place. That's it.
-                    </p>
-                  </div>
-
-                  <div>
-                    <div id="image01" class="image-component instance-1 style-1" data-position="center">
-                      <a href="https://mega.nz/folder/9F8FnT5B#1Ai841VVbCkJyhVbCeI7Ig" class="frame">
-                        <img
-                          src="assets/images/image01.jpg"
-                          alt="In-game view of a red room with the words Welcome! Everything is fine!"
-                        />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <article class="row" style="--h: #4f76ff; --p: #001bab">
+            <a class="frame" href="https://mega.nz/folder/8QsFASRZ#zh_RR-oCscsU_sFqlQ-AOA">
+              <img
+                src="assets/images/image07.jpg"
+                alt="Illustration of a tree-stump creature and a blonde, cat-eared girl holding hands"
+              />
+            </a>
+            <div>
+              <h2>Can You Find Bibble?</h2>
+              <p>
+                Oh no! I lost Bibble. Please find him for me! What's Bibble? He's my best friend, obviously... oh, you
+                mean what IS he? That.. I have no idea.
+              </p>
             </div>
-          </section>
+          </article>
 
-          <!-- ================================================================
-               Video Editing
-               ================================================================ -->
-          <section id="video-section" aria-labelledby="text10">
-            <ul id="buttons04" class="buttons-component instance-4" aria-label="Portfolio sections">
-              <li>
-                <a href="#homepage" class="n01" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-home"></use></svg>
-                  <span class="label">Homepage</span>
-                </a>
-              </li>
-              <li>
-                <a href="#gamedesign" class="n02" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg>
-                  <span class="label">Game Design</span>
-                </a>
-              </li>
-              <li>
-                <a href="#video" class="n03" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
-                  <span class="label">Video Editing</span>
-                </a>
-              </li>
-              <li>
-                <a href="#design" class="n04" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-art"></use></svg>
-                  <span class="label">Design</span>
-                </a>
-              </li>
-            </ul>
-
-            <h1 id="text10" class="text-component instance-10 style-6">Video Editing</h1>
-
-            <div id="container06" class="container-component instance-6 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text14" class="text-component instance-14 style-10">Mutiny music video</h2>
-                    <p id="text17" class="text-component instance-17">
-                      A music video I directed, filmed(minus the first person POV) and edited. This was done in VR. The
-                      song is from Epic the Musical.
-                    </p>
-                  </div>
-
-                  <div>
-                    <div
-                      id="video02"
-                      class="video-component instance-2 style-1"
-                      data-video-src="https://www.youtube-nocookie.com/embed/BwtR1IihmyA?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=BwtR1IihmyA&amp;autoplay=1&amp;mute=1"
-                      data-video-title="Mutiny music video"
-                    >
-                      <div class="frame with-overlay">
-                        <img
-                          class="player thumbnail"
-                          src="assets/videos/video02_thumbnail.jpg"
-                          alt=""
-                          role="button"
-                          tabindex="0"
-                          aria-label="Play video: Mutiny music video"
-                          draggable="false"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <article class="row flip" style="--h: #0ca1c2; --p: #00ad07">
+            <div>
+              <h2>The Fine Place</h2>
+              <p>This is a VR Experience based off the TV show The Good Place. That's it.</p>
             </div>
+            <a class="frame" href="https://mega.nz/folder/9F8FnT5B#1Ai841VVbCkJyhVbCeI7Ig">
+              <img
+                src="assets/images/image01.jpg"
+                alt="In-game view of a red room with the words Welcome! Everything is fine!"
+              />
+            </a>
+          </article>
+        </section>
 
-            <div id="container08" class="container-component instance-8 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <div
-                      id="video03"
-                      class="video-component instance-3 style-1"
-                      data-video-src="https://www.youtube-nocookie.com/embed/uxjueYo0dFA?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=uxjueYo0dFA&amp;autoplay=1&amp;mute=1"
-                      data-video-title="Just a Man"
-                    >
-                      <div class="frame with-overlay">
-                        <img
-                          class="player thumbnail"
-                          src="assets/videos/video03_thumbnail.jpg"
-                          alt=""
-                          role="button"
-                          tabindex="0"
-                          aria-label="Play video: Just a Man"
-                          draggable="false"
-                        />
-                      </div>
-                    </div>
-                  </div>
+        <section id="video-section" class="page" aria-labelledby="video-title">
+          <h1 id="video-title">Video Editing</h1>
 
-                  <div>
-                    <h2 id="text18" class="text-component instance-18 style-11">Just a Man</h2>
-                    <p id="text19" class="text-component instance-19">
-                      A video I made in After Effects. The song is from Epic the Musical.
-                    </p>
-                  </div>
-                </div>
-              </div>
+          <article class="row flip" style="--h: #29286b; --p: #1188f5">
+            <div>
+              <h2>Mutiny music video</h2>
+              <p>
+                A music video I directed, filmed(minus the first person POV) and edited. This was done in VR. The song
+                is from Epic the Musical.
+              </p>
             </div>
-
-            <div id="container01" class="container-component instance-1 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text08" class="text-component instance-8">Chinatown Mini Documentary</h2>
-                    <p id="text20" class="text-component instance-20 style-2">
-                      A mini documentary on Chinatown. I edited the video along with some shots being mine.
-                    </p>
-                  </div>
-
-                  <div>
-                    <div
-                      id="video04"
-                      class="video-component instance-4 style-1"
-                      data-video-src="https://www.youtube-nocookie.com/embed/RBpozl8whik?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=RBpozl8whik&amp;autoplay=1&amp;mute=1"
-                      data-video-title="Chinatown Mini Documentary"
-                    >
-                      <div class="frame with-overlay">
-                        <img
-                          class="player thumbnail"
-                          src="assets/videos/video04_thumbnail.jpg"
-                          alt=""
-                          role="button"
-                          tabindex="0"
-                          aria-label="Play video: Chinatown Mini Documentary"
-                          draggable="false"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div
+              class="video"
+              data-src="https://www.youtube-nocookie.com/embed/BwtR1IihmyA?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=BwtR1IihmyA&amp;autoplay=1&amp;mute=1"
+              data-title="Mutiny music video"
+            >
+              <img
+                class="thumb"
+                src="assets/videos/video02_thumbnail.jpg"
+                alt=""
+                role="button"
+                tabindex="0"
+                aria-label="Play video: Mutiny music video"
+                draggable="false"
+              />
             </div>
-          </section>
+          </article>
 
-          <!-- ================================================================
-               Design
-               ================================================================ -->
-          <section id="design-section" aria-label="Design">
-            <ul id="buttons03" class="buttons-component instance-3" aria-label="Portfolio sections">
-              <li>
-                <a href="#homepage" class="n01" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-home"></use></svg>
-                  <span class="label">Homepage</span>
-                </a>
-              </li>
-              <li>
-                <a href="#gamedesign" class="n02" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg>
-                  <span class="label">Game Design</span>
-                </a>
-              </li>
-              <li>
-                <a href="#video" class="n03" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
-                  <span class="label">Video Editing</span>
-                </a>
-              </li>
-              <li>
-                <a href="#design" class="n04" role="button">
-                  <svg aria-hidden="true" focusable="false"><use href="#icon-art"></use></svg>
-                  <span class="label">Design</span>
-                </a>
-              </li>
-            </ul>
-
-            <div id="container02" class="container-component instance-2 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="1,0" data-reorder-breakpoint="medium">
-                  <div>
-                    <h2 id="text01" class="text-component instance-1 style-1">Helvetica the Movie</h2>
-                    <p id="text02" class="text-component instance-2 style-2">
-                      Probably one of the most boring movie I have ever watched in my life... and I've watched this
-                      movie 3 times now but hey, at least I know about Helvetica now!
-                    </p>
-                  </div>
-
-                  <div>
-                    <div id="image03" class="image-component instance-3 style-1" data-position="center">
-                      <a
-                        href="https://risa-akiyama.itch.io/i-was-bored-so-i-joined-the-hero-from-another-worlds-party"
-                        class="frame"
-                      >
-                        <img
-                          src="assets/images/image03.jpg"
-                          alt="Poster for the documentary Helvetica, A Film by Gary Hustwit — The Ultimate Typeface"
-                        />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <article class="row flip" style="--h: #6b2828; --p: #bf2222">
+            <div
+              class="video"
+              data-src="https://www.youtube-nocookie.com/embed/uxjueYo0dFA?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=uxjueYo0dFA&amp;autoplay=1&amp;mute=1"
+              data-title="Just a Man"
+            >
+              <img
+                class="thumb"
+                src="assets/videos/video03_thumbnail.jpg"
+                alt=""
+                role="button"
+                tabindex="0"
+                aria-label="Play video: Just a Man"
+                draggable="false"
+              />
             </div>
-
-            <div id="container07" class="container-component instance-7 style-1 columns">
-              <div class="wrapper">
-                <div class="inner" data-onvisible-trigger="1" data-reorder="0,1" data-reorder-breakpoint="medium">
-                  <div>
-                    <div id="image05" class="image-component instance-5 style-1" data-position="center">
-                      <a href="https://mega.nz/folder/8QsFASRZ#zh_RR-oCscsU_sFqlQ-AOA" class="frame">
-                        <img
-                          src="assets/images/image05.jpg"
-                          alt="Packaging designs for instant boba tea featuring cute Love and Deepspace characters"
-                        />
-                      </a>
-                    </div>
-                  </div>
-
-                  <div>
-                    <h2 id="text13" class="text-component instance-13 style-5">Love and Deepspace Boba</h2>
-                    <p id="text16" class="text-component instance-16 style-7">
-                      Some cute boba tea for your favorite Love and Deepspace love interest~
-                    </p>
-                  </div>
-                </div>
-              </div>
+            <div>
+              <h2>Just a Man</h2>
+              <p>A video I made in After Effects. The song is from Epic the Musical.</p>
             </div>
-          </section>
+          </article>
 
-          <footer id="footer">
-          </footer>
-        </div>
-      </div>
+          <article class="row flip" style="--h: #cc1b1b; --p: #000">
+            <div>
+              <h2>Chinatown Mini Documentary</h2>
+              <p>A mini documentary on Chinatown. I edited the video along with some shots being mine.</p>
+            </div>
+            <div
+              class="video"
+              data-src="https://www.youtube-nocookie.com/embed/RBpozl8whik?rel=0&amp;loop=1&amp;controls=1&amp;cc_load_policy=0&amp;playlist=RBpozl8whik&amp;autoplay=1&amp;mute=1"
+              data-title="Chinatown Mini Documentary"
+            >
+              <img
+                class="thumb"
+                src="assets/videos/video04_thumbnail.jpg"
+                alt=""
+                role="button"
+                tabindex="0"
+                aria-label="Play video: Chinatown Mini Documentary"
+                draggable="false"
+              />
+            </div>
+          </article>
+        </section>
+
+        <section id="design-section" class="page" aria-label="Design">
+          <article class="row flip" style="--h: #d40000; --p: #000">
+            <div>
+              <h2>Helvetica the Movie</h2>
+              <p>
+                Probably one of the most boring movie I have ever watched in my life... and I've watched this movie 3
+                times now but hey, at least I know about Helvetica now!
+              </p>
+            </div>
+            <a
+              class="frame"
+              href="https://risa-akiyama.itch.io/i-was-bored-so-i-joined-the-hero-from-another-worlds-party"
+            >
+              <img
+                src="assets/images/image03.jpg"
+                alt="Poster for the documentary Helvetica, A Film by Gary Hustwit — The Ultimate Typeface"
+              />
+            </a>
+          </article>
+
+          <article class="row" style="--h: #4f76ff; --p: #001bab">
+            <a class="frame" href="https://mega.nz/folder/8QsFASRZ#zh_RR-oCscsU_sFqlQ-AOA">
+              <img
+                src="assets/images/image05.jpg"
+                alt="Packaging designs for instant boba tea featuring cute Love and Deepspace characters"
+              />
+            </a>
+            <div>
+              <h2>Love and Deepspace Boba</h2>
+              <p>Some cute boba tea for your favorite Love and Deepspace love interest~</p>
+            </div>
+          </article>
+        </section>
+      </main>
     </div>
   </body>
 </html>
