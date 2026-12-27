@@ -389,6 +389,10 @@ h1 {
   fill: #c70000;
 }
 
+.socials a[aria-label="Itch.io"] svg {
+  fill: none;
+}
+
 .hero-art {
   width: auto;
   max-width: 100%;
