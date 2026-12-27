@@ -348,15 +348,16 @@ h1 {
 
 .hero-copy h2 {
   color: #fefaf1;
-  font-size: 2.5em;
+  font-size: 3.75em;
   font-weight: 400;
-  line-height: 1.375;
+  line-height: 1.2;
 }
 
 .hero-copy p {
-  margin-top: 2rem;
+  margin-top: 1.25rem;
   color: #fefaf1;
-  line-height: 1.875;
+  font-size: 1.3em;
+  line-height: 1.65;
 }
 
 .socials {
@@ -437,7 +438,7 @@ body.home .hero {
 
 body.home .hero h1 {
   flex-shrink: 0;
-  margin-bottom: clamp(5.5rem, 12vh, 8.5rem);
+  margin-bottom: clamp(1.5rem, 3.5vh, 2.5rem);
 }
 
 body.home .hero-card {
@@ -445,19 +446,27 @@ body.home .hero-card {
   flex: 1;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
-  column-gap: clamp(1.5rem, 4vw, 6rem);
+  column-gap: clamp(1.5rem, 4vw, 4.5rem);
   row-gap: 0;
   align-items: stretch;
   min-height: 0;
-  padding-top: clamp(1rem, 4vh, 6rem);
-  padding-bottom: clamp(1rem, 4vh, 6rem);
+  padding-top: clamp(0.75rem, 2vh, 1.75rem);
+  padding-bottom: clamp(0.75rem, 2vh, 1.75rem);
   container-type: size;
 }
 
 body.home .hero-copy {
   grid-column: 1;
-  grid-row: 1 / -1;
-  padding-bottom: 4.25em;
+  grid-row: 2;
+  justify-content: space-evenly;
+  gap: 1.15rem;
+  align-self: stretch;
+  min-height: 0;
+  padding-bottom: 3em;
+}
+
+body.home .hero-copy p {
+  margin-top: 0;
 }
 
 body.home .socials {
@@ -594,6 +603,8 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   body.home .hero-copy {
     flex: 0 0 auto;
     order: 1;
+    justify-content: center;
+    gap: 0.75rem;
     padding-bottom: 0;
   }
 
@@ -604,13 +615,13 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 
   body.home .hero-copy h2 {
-    font-size: 1.75em;
+    font-size: 2.15em;
   }
 
   body.home .hero-copy p {
-    margin-top: 0.75rem;
-    font-size: 0.95em;
-    line-height: 1.7;
+    margin-top: 0;
+    font-size: 1.05em;
+    line-height: 1.65;
   }
 
   body.home .socials {
@@ -673,12 +684,12 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 
   body.home .hero-copy h2 {
-    font-size: 1.5em;
+    font-size: 1.7em;
   }
 
   body.home .hero-copy p {
-    margin-top: 0.5rem;
-    font-size: 0.85em;
+    margin-top: 0;
+    font-size: 0.95em;
     line-height: 1.5;
   }
 
@@ -729,7 +740,9 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
     flex: unset;
     order: 0;
     grid-column: 1;
-    grid-row: 1 / -1;
+    grid-row: 2;
+    justify-content: space-evenly;
+    padding-bottom: 2.6em;
   }
 
   body.home .hero-visual {
@@ -751,12 +764,12 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 
   body.home .hero-copy h2 {
-    font-size: 1.5em;
+    font-size: 1.7em;
   }
 
   body.home .hero-copy p {
-    margin-top: 0.35rem;
-    font-size: 0.8em;
+    margin-top: 0;
+    font-size: 0.9em;
     line-height: 1.45;
   }
 
