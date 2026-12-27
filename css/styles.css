@@ -336,8 +336,7 @@ body.home .site {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding-top: clamp(1rem, 4vh, 4rem);
-  padding-bottom: clamp(0.75rem, 3vh, 3rem);
+  padding-bottom: 0;
 }
 
 body.home .site > main {
@@ -345,11 +344,6 @@ body.home .site > main {
   flex: 1;
   flex-direction: column;
   min-height: 0;
-}
-
-body.home .nav {
-  flex-shrink: 0;
-  margin-bottom: clamp(0.75rem, 2vh, 2rem);
 }
 
 body.home .hero {
@@ -361,9 +355,6 @@ body.home .hero {
 
 body.home .hero h1 {
   flex-shrink: 0;
-  margin-bottom: clamp(0.75rem, 2vh, 2rem);
-  font-size: clamp(2rem, min(6.5vh, 5.5vw), 4em);
-  line-height: 1.1;
 }
 
 body.home .hero-card {
@@ -479,10 +470,6 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
     margin-top: 1.25rem;
   }
 
-  body.home .nav {
-    margin-bottom: 0.75rem;
-  }
-
   body.home .hero-card {
     flex-direction: column;
     gap: 1.25rem;
@@ -544,8 +531,35 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 }
 
+/* Short phone screens: tighten the copy so the artwork keeps its size */
+@media (max-width: 736px) and (max-height: 720px) {
+  body.home .hero-card {
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+  }
+
+  body.home .hero-copy h2 {
+    font-size: 1.5em;
+  }
+
+  body.home .hero-copy p {
+    margin-top: 0.5rem;
+    font-size: 0.85em;
+    line-height: 1.5;
+  }
+
+  body.home .socials {
+    margin-top: 0.65rem;
+    font-size: 1.25em;
+  }
+}
+
 /* Short landscape screens */
-@media (max-height: 500px) and (orientation: landscape) {
+@media (max-height: 640px) and (orientation: landscape) {
+  .site {
+    padding-top: 1rem;
+  }
+
   .nav {
     gap: 0.4rem 0.6rem;
     margin-bottom: 0.5rem;
