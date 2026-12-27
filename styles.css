@@ -779,7 +779,7 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
   }
 }
 
-/* Homepage desktop layout, matched to Group 18.svg (1919 x 952).
+/* Homepage desktop layout.
    --u is one mockup pixel. The nav and other sections are unaffected. */
 @media (min-width: 981px) and (min-height: 641px) {
   body.home {
