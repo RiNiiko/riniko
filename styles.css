@@ -58,7 +58,7 @@ body::before {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: url("../assets/images/pattern.svg") center / 809px repeat;
+  background: url("assets/images/pattern.svg") center / 809px repeat;
 }
 
 body::after {
@@ -67,7 +67,7 @@ body::after {
   inset: 0;
   z-index: 10;
   pointer-events: none;
-  background: #ffc682 url("../assets/images/loader.svg") center / 3.75rem no-repeat;
+  background: #ffc682 url("assets/images/loader.svg") center / 3.75rem no-repeat;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.8s ease, visibility 0.8s;
@@ -290,7 +290,7 @@ h1 {
 
 .video::after {
   z-index: 2;
-  background: url("../assets/images/play-overlay.svg") center / clamp(1rem, 3.5rem, 25%) no-repeat;
+  background: url("assets/images/play-overlay.svg") center / clamp(1rem, 3.5rem, 25%) no-repeat;
   opacity: 0.75;
 }
 
