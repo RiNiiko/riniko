@@ -148,24 +148,26 @@ h1 {
   text-align: center;
 }
 
+.page:not(.hero) {
+  --project-heading: 64px;
+  --project-body: 32px;
+  --project-copy-gap: 2.15rem;
+  --project-media-gap: 6rem;
+  --project-gap: 10.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--project-gap);
+}
+
 .page:not(.hero) > h1 {
-  margin-bottom: 5rem;
+  margin-bottom: 0;
 }
 
 .row {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6rem;
-  margin-top: 2.5rem;
-}
-
-.page:not(.hero) > h1 + .row {
-  margin-top: 4.5rem;
-}
-
-.row + .row {
-  margin-top: 10.5rem;
+  gap: var(--project-media-gap);
 }
 
 .row > * {
@@ -182,20 +184,16 @@ h1 {
 
 .row h2 {
   color: var(--h);
-  font-size: 64px;
+  font-size: var(--project-heading);
   font-weight: 400;
   line-height: 1.3;
 }
 
 .row p {
-  margin-top: 1.25rem;
+  margin-top: var(--project-copy-gap);
   color: var(--p);
-  font-size: 32px;
+  font-size: var(--project-body);
   line-height: 1.65;
-}
-
-.row.copy-gap p {
-  margin-top: 2.15rem;
 }
 
 /* Framed images */
@@ -441,14 +439,13 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
 }
 
 @media (max-width: 1240px) {
-  .row {
-    flex-direction: column;
-    gap: 3rem;
-    margin-top: 2rem;
+  .page:not(.hero) {
+    --project-media-gap: 3rem;
+    --project-gap: 8rem;
   }
 
-  .row + .row {
-    margin-top: 8rem;
+  .row {
+    flex-direction: column;
   }
 
   .row > * {
@@ -497,34 +494,12 @@ body:not(.is-loading) .page:not([hidden]) > :nth-child(4) {
     font-size: 2.25em;
   }
 
-  .page:not(.hero) > h1 {
-    margin-bottom: 2.75rem;
-  }
-
-  .row {
-    gap: 2.5rem;
-    margin-top: 1.5rem;
-  }
-
-  .page:not(.hero) > h1 + .row {
-    margin-top: 2.5rem;
-  }
-
-  .row + .row {
-    margin-top: 6.5rem;
-  }
-
-  .row h2 {
-    font-size: 48px;
-  }
-
-  .row p {
-    margin-top: 1.25rem;
-    font-size: 24px;
-  }
-
-  .row.copy-gap p {
-    margin-top: 1.75rem;
+  .page:not(.hero) {
+    --project-heading: 48px;
+    --project-body: 24px;
+    --project-copy-gap: 1.75rem;
+    --project-media-gap: 2.5rem;
+    --project-gap: 6.5rem;
   }
 
   body.home .hero-card {
