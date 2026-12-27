@@ -47,6 +47,10 @@ svg {
   fill: currentColor;
 }
 
+.sprites {
+  display: none;
+}
+
 /* Background pattern & loading screen */
 body::before {
   content: "";
@@ -194,6 +198,41 @@ h1 {
   color: var(--p);
   font-size: var(--project-body);
   line-height: 1.65;
+}
+
+.ink-crimson {
+  --h: #d40000;
+  --p: #000;
+}
+
+.ink-cobalt {
+  --h: #4f76ff;
+  --p: #001bab;
+}
+
+.ink-teal {
+  --h: #1aa3b8;
+  --p: #3b2418;
+}
+
+.ink-indigo {
+  --h: #29286b;
+  --p: #1188f5;
+}
+
+.ink-maroon {
+  --h: #6b2828;
+  --p: #bf2222;
+}
+
+.ink-scarlet {
+  --h: #cc1b1b;
+  --p: #000;
+}
+
+.ink-rose {
+  --h: #c45d7a;
+  --p: #4a4a58;
 }
 
 /* Framed images */
