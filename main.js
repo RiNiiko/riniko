@@ -55,7 +55,6 @@
     current = page;
     const isHome = page === pages[0];
     body.classList.toggle("home", isHome);
-    document.documentElement.classList.toggle("home", isHome);
 
     const name = pageName(page);
     nav.querySelectorAll("a").forEach((link) => {
